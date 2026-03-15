@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Fest 2025</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0ec0d7;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #e0f7fa, #fff3e0);
+      color: #222;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #444;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      margin: 20px;
+      background: #c0d5e4;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      color: #f76c6c;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .about-img {
+      max-width: 100%;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    ul li {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    ul li::before {
+      content: "🎯 ";
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #f76c6c;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #e35b5b;
+    }
+
+    .success-message {
+      text-align: center;
+      margin-top: 20px;
+      color: rgb(6, 26, 27);
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e0f7fa;
+      color: #000;
+    }
+
+    img.event-img {
+      width: 100%;
+      max-width: 400px;
+      margin: 10px auto;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .year-link {
+      display: inline-block;
+      background: #f1f1f1;
+      color: #333;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .year-link:hover {
+      background: #ddd;
+    }
+
+    .schedule-details {
+      display: none;
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      section {
+        margin: 10px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎉 College Fest 2025 🎉</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#registration">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img src="banner.jpg" alt="College Fest Banner" class="event-img" />
+
+  <section id="about">
+    <h2>About the Fest</h2>
+    <p>Join us for an unforgettable experience at the College Fest 2025! Enjoy a variety of events, workshops, and activities.</p>
+    <img src="about.jpg" alt="Fest Crowd" class="about-img" />
+    <p>Follow us on <a href="https://www.instagram.com/vidyuth2025/" target="_blank">Instagram</a>.</p>
+  </section>
+
+  <section id="events">
+    <h2>Events</h2>
+    <ul>
+      <li>Music Concert</li>
+      <li>Art Exhibition</li>
+      <li>Tech Talks</li>
+      <li>Sports Competitions</li>
+    </ul>
+    <img src="events.jpg" alt="Event Highlights" class="event-img" />
+  </section>
+
+  <section id="schedule">
+    <h2>Schedule</h2>
+    <p>Click a year to view the schedule:</p>
+    <div class="year-link" onclick="toggleSchedule('schedule2025')">2025</div>
+    <div class="year-link" onclick="toggleSchedule('schedule2024')">2024</div>
+    <div class="year-link" onclick="toggleSchedule('schedule2023')">2023</div>
+    <div class="year-link" onclick="toggleSchedule('schedule2022')">2022</div>
+    <div class="year-link" onclick="toggleSchedule('schedule2021')">2021</div>
+    <div class="year-link" onclick="toggleSchedule('schedule2020')">2020</div>
+
+    <div id="schedule2025" class="schedule-details">
+      <h3>📅 Vidyuth 2025</h3>
+      <ul>
+        <li>10:00 AM - Auto Expo </li>
+        <li>12:00 PM - Dog Show</li>
+        <li>03:00 PM - Cultural Show</li>
+        <li>06:00 PM - Rock Night</li>
+      </ul>
+    </div>
+
+    <div id="schedule2024" class="schedule-details">
+      <h3>📅 Vidyuth 2024</h3>
+      <ul>
+        <li>10:00 AM - Opening Ceremony</li>
+        <li>11:00 AM - Cultural Events </li>
+        <li>01:00 PM - Painting</li>
+        <li>03:00 PM - Dance & Cultural Events</li>
+        <li>06:00 PM - Music Concert</li>
+      </ul>
+    </div>
+
+    <div id="schedule2023" class="schedule-details">
+      <h3>📅 Vidyuth 2023</h3>
+      <ul>
+        <li>09:30 AM - Inauguration</li>
+        <li>10:30 AM - Guest Talk (Tech Trends)</li>
+        <li>12:00 PM - Art & Craft Expo</li>
+        <li>02:00 PM - Sports Meet</li>
+        <li>05:00 PM - DJ Night</li>
+      </ul>
+    </div>
+
+    <div id="schedule2022" class="schedule-details">
+      <h3>📅 Vidyuth 2022</h3>
+      <ul>
+        <li>10:00 AM - Keynote Speech</li>
+        <li>11:30 AM - App Dev Contest</li>
+        <li>01:00 PM - Open Mic</li>
+        <li>03:30 PM - Photography Contest</li>
+        <li>06:00 PM - Band Performance</li>
+      </ul>
+    </div>
+
+    <div id="schedule2021" class="schedule-details">
+      <h3>📅 Vidyuth 2021</h3>
+      <ul>
+        <li>09:00 AM - Virtual Welcome</li>
+        <li>10:00 AM - Fashion Show </li>
+        <li>01:00 PM - Debate Competition</li>
+        <li>03:00 PM - Online Games</li>
+        <li>05:00 PM - Virtual Concert</li>
+      </ul>
+    </div>
+
+    <div id="schedule2020" class="schedule-details">
+      <h3>📅 Vidyuth 2020</h3>
+      <ul>
+        <li>10:00 AM - Opening</li>
+        <li>11:00 AM - Tech Quiz</li>
+        <li>01:00 PM - Treasure Hunt</li>
+        <li>03:00 PM - Street Play</li>
+        <li>05:00 PM - DJ Night</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="registration">
+    <h2>Registration Form</h2>
+    <form id="regForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="USN">USN:</label>
+      <input type="text" id="USN" name="USN" required>
+
+      <button type="submit">Register</button>
+    </form>
+    <div id="message" class="success-message"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@collegefest2025.com</p>
+    <p>Phone: (123) 456-7890</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 College Fest. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('regForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const usn = document.getElementById('USN').value.trim();
+      const messageBox = document.getElementById('message');
+
+      if (name && usn) {
+        messageBox.textContent = "🎉 Registration Successful! 🎉";
+        this.reset();
+      } else {
+        messageBox.textContent = "";
+      }
+    });
+
+    function toggleSchedule(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
